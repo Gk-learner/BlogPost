@@ -1,0 +1,20 @@
+.postCard{
+    background-color: lightgrey;
+    padding: 20px 17px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: black;
+    margin:20px 
+}
+ul li {
+    list-style-type: none;
+    color: blue;
+}
+ul{
+    display: flex;
+    margin-left:-44px;
+    justify-content:space-between;
+}
+body h2{
+  text-align: center;
+}
